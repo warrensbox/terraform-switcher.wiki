@@ -12,10 +12,9 @@ See installation guide here: [tfswitch installtion](https://warrensbox.github.io
 
 # How to build
 1. Check out the master branch
-2. You need dep installed (https://golang.github.io/dep/docs/installation.html)
-3. Get dependencies: `dep ensure`
-4. Build binary: `go build -v -o tfswitch`. This should produce a `tfswitch` binary
-5. Edit the code. 
-6. Test code: `go test -v ./...`
-7. Build again: `go build -v -o tfswitch` and test locally again
-8. Open a pull request to the **develop** branch
+2. Build binary: `make tfswitch`. This should produce a `tfswitch` binary
+3. Edit the code. 
+4. Build binary: `make tfswitch`. This should override the previous `tfswitch` binary
+5. Test code: `go test -v ./...`
+6. Build again: `go build -v -o tfswitch` and test locally again
+7. Open a pull request to the **develop** branch
